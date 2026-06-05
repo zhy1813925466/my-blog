@@ -1,0 +1,41 @@
+---
+title: "Getting Started with Next.js"
+date: "2026-05-28"
+excerpt: "A beginner-friendly guide to building your first Next.js application."
+tags: ["nextjs", "react", "guide"]
+---
+
+## What is Next.js?
+
+Next.js is a React framework that gives you building blocks to create web applications. It handles the tooling and configuration needed for React, and provides additional structure, features, and optimizations for your application.
+
+## Why Next.js?
+
+1. **Server-Side Rendering** — Better SEO and initial page load
+2. **File-Based Routing** — Routes map to your file structure
+3. **API Routes** — Backend endpoints in the same project
+4. **Static Generation** — Pre-render pages at build time
+
+## App Router vs Pages Router
+
+Next.js 13+ introduced the **App Router**, which is the recommended way to build applications. It uses:
+
+- `layout.tsx` for shared layouts
+- `page.tsx` for route content
+- `loading.tsx` for loading states
+- `error.tsx` for error boundaries
+
+### Project Structure
+
+```
+app/
+├── layout.tsx    # Root layout (shared across all pages)
+├── page.tsx      # Home page (/)
+├── posts/
+│   └── [slug]/
+│       └── page.tsx  # Dynamic route (/posts/hello-world)
+```
+
+---
+
+Now you're ready to build something great!

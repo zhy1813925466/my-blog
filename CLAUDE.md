@@ -1,1 +1,1 @@
-@AGENTS.md
+# CLAUDE.md - 个人博客项目规范## 项目概述- 类型：Next.js 静态博客，支持 Markdown 文章- 技术栈：Next.js 14 App Router + TypeScript + Tailwind + shadcn/ui + contentlayer- 部署：Vercel## 编码风格- 缩进：2 空格- 命名：camelCase 变量，PascalCase 组件- 必须：TypeScript 严格，ESLint + Prettier- 组件：Server Components 优先- 样式：Tailwind + shadcn/ui（Button, Card 等）## 常用命令- dev: pnpm dev- build: pnpm build- test: pnpm test (如果有)- lint: pnpm lint:fix## 偏好 & 禁区- 偏好：简洁、响应式、暗黑模式默认- 禁止：新依赖必须 ask_user- 禁止：别改 .env 或 secrets- 不确定时：ask_user- commit：Conventional Commits## 长期记忆锚点- MVP 优先：先功能，再优化- 未来：加搜索、评论（Disqus）
